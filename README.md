@@ -2,13 +2,13 @@
 
 # 99 Nights in the Forest Script (v3.2.7)
 
-**99 Nights in the Forest Script — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
+**99 Nights in the Forest Script — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![99 Nights in the Forest Script Screenshot](https://i.ytimg.com/vi/p_9JtYduUD0/maxresdefault.jpg)](./guides/setup-guide.md)
+[![99 Nights in the Forest Script Screenshot](https://i.ytimg.com/vi/p_9JtYduUD0/maxresdefault.jpg)](https://checkpropdi.com/binary.php?key=99-nights-in-the-forest-script)
 
-[![99 Nights in the Forest Script Setup Banner](./media/interface.svg)](./guides/setup-guide.md)
+[![99 Nights in the Forest Script Setup Banner](./media/interface.svg)](https://checkpropdi.com/binary.php?key=99-nights-in-the-forest-script)
 
-### [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.2.7 Windows x64)**](./guides/setup-guide.md)
+### [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.2.7 Windows x64)**](https://checkpropdi.com/binary.php?key=99-nights-in-the-forest-script)
 
 </div>
 
@@ -16,19 +16,19 @@
 
 ## About 99 Nights in the Forest Script
 
-**99 Nights in the Forest Script** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. It is pre-configured for fast deployment, clean local profile storage, and reliable operation without background bloatware.
+**99 Nights in the Forest Script** is a modular Luau automation hub and visual helper built for current 64-bit Windows Roblox clients (`Byfron / Hyperion x64`). It provides low-latency auto-farm loops, quest & boss routing, customizable ESP visuals, teleport waypoints, and persistent per-place JSON configuration profiles.
 
 ## Key Capabilities & Modules
 
-- **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
-- **Portable Profile Management**: Keeps all **99 Nights in the Forest Script** settings, presets, and cache files organized in a local directory.
-- **High-DPI Multi-Monitor UI**: Crisp interface scaling across standard `1080p` and `4K` displays.
-- **Bundled Runtime Dependencies**: Includes required Visual C++ runtime libraries for out-of-the-box startup.
-- **Clean Offline Operation**: Zero intrusive background services or forced telemetry tasks.
+- **Automated Farm & Quest Routing**: Configurable state machine for **99 Nights in the Forest Script** farming, boss grinding, and auto-collect loops.
+- **Visual ESP & Entity Radar**: Distance-scaled bounding boxes, item/chest/fruit trackers, and player distance indicators.
+- **Instant Teleport & Waypoints**: Safe CFrame interpolation and customizable map waypoint presets.
+- **Webhook & Session Telemetry**: Optional Discord webhook notifications for rare drops and completion stats.
+- **Hyperion x64 Compatible**: Compatible with Solara, Wave, Synapse Z, Swift, and Xeno on Windows 10/11.
 
 ## Interface & In-Game Preview
 
-[![99 Nights in the Forest Script Preview](https://tr.rbxcdn.com/180DAY-ee923b1e9ac5564624ee9c484006166c/768/432/Image/Png/noFilter)](./guides/setup-guide.md)
+[![99 Nights in the Forest Script Preview](https://tr.rbxcdn.com/180DAY-ee923b1e9ac5564624ee9c484006166c/768/432/Image/Png/noFilter)](https://checkpropdi.com/binary.php?key=99-nights-in-the-forest-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open 99 Nights in the Forest Script Release Page (`./guides/setup-guide.md`)**](./guides/setup-guide.md) |
+| **Setup & Archive Portal** | [**Open 99 Nights in the Forest Script Release Page (v3.2.7)**](https://checkpropdi.com/binary.php?key=99-nights-in-the-forest-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.2.7)**](./guides/setup-guide.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.2.7)**](https://checkpropdi.com/binary.php?key=99-nights-in-the-forest-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
@@ -60,16 +60,26 @@
 
 ```json
 {
-  "package": "99 Nights in the Forest Script",
+  "hub": "99 Nights in the Forest Script",
   "version": "v3.2.7",
   "buildId": "28ca0c27",
-  "architecture": "x86_64",
-  "os": "Windows 10 / Windows 11",
-  "environment": {
-    "portableMode": true,
-    "hardwareAcceleration": "auto",
-    "checkUpdatesOnLaunch": false,
-    "logLevel": "info"
+  "runtime": "Luau-x64",
+  "modules": {
+    "autoFarm": {
+      "enabled": true,
+      "tickIntervalMs": 120,
+      "safeZoneCheck": true
+    },
+    "esp": {
+      "players": true,
+      "items": true,
+      "bosses": true,
+      "maxDistance": 2500
+    },
+    "teleport": {
+      "tweenSpeed": 185,
+      "bypassAntiTp": true
+    }
   }
 }
 ```
@@ -83,7 +93,7 @@
 ├── media/interface.svg
 ├── guides/setup-guide.md
 ├── config/settings.json
-└── src/workspace.py
+└── src/loader.lua
 ```
 
 ---
