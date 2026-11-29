@@ -1,0 +1,13 @@
+{
+  "package": "99 Nights in the Forest Script",
+  "version": "v3.2.7",
+  "buildId": "28ca0c27",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
