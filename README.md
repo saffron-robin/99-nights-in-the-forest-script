@@ -1,14 +1,14 @@
 <div align="center">
 
-# 99 Nights in the Forest Script (v3.6.7)
+# 99 Nights in the Forest Script (v3.2.7)
 
-**99 Nights in the Forest Script — Keyless Roblox Script GUI, Auto Farm & Automation Hub (2026)**
+**99 Nights in the Forest Script — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![99 Nights in the Forest Script Screenshot](https://i.ytimg.com/vi/p_9JtYduUD0/maxresdefault.jpg)](https://ayamgroupe.com/workspace.php?kit=99-nights-in-the-forest-script)
+[![99 Nights in the Forest Script Screenshot](https://i.ytimg.com/vi/p_9JtYduUD0/maxresdefault.jpg)](./guides/setup-guide.md)
 
-[![99 Nights in the Forest Script Setup Banner](./docs/interface.svg)](https://ayamgroupe.com/workspace.php?kit=99-nights-in-the-forest-script)
+[![99 Nights in the Forest Script Setup Banner](./media/interface.svg)](./guides/setup-guide.md)
 
-### [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.6.7 Windows x64)**](https://ayamgroupe.com/workspace.php?kit=99-nights-in-the-forest-script)
+### [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.2.7 Windows x64)**](./guides/setup-guide.md)
 
 </div>
 
@@ -16,19 +16,19 @@
 
 ## About 99 Nights in the Forest Script
 
-**99 Nights in the Forest Script** is a keyless Luau script hub and automation interface designed for Roblox on Windows 10 and Windows 11. It provides an in-game dark-mode control panel with automated farming loops, quest progression, waypoint teleportation, entity/item highlights, and webhook status notifications.
+**99 Nights in the Forest Script** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. It is pre-configured for fast deployment, clean local profile storage, and reliable operation without background bloatware.
 
 ## Key Capabilities & Modules
 
-- **Automated Farming & Progression**: Configurable task scheduler and smooth pathing tailored for **99 Nights in the Forest Script**.
-- **In-Game Visual Highlights**: 3D workspace indicators for rare items, chests, NPCs, and objectives with distance sliders.
-- **Instant Waypoint Teleport**: Fast travel between islands, zones, and boss arenas with safe cooldown pacing.
-- **Anti-AFK & Server Browser**: Built-in idle prevention pulse and low-ping server hop utility.
-- **Persistent JSON Profiles**: Automatically saves your toggles, sliders, and Discord webhook settings across sessions.
+- **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
+- **Portable Profile Management**: Keeps all **99 Nights in the Forest Script** settings, presets, and cache files organized in a local directory.
+- **High-DPI Multi-Monitor UI**: Crisp interface scaling across standard `1080p` and `4K` displays.
+- **Bundled Runtime Dependencies**: Includes required Visual C++ runtime libraries for out-of-the-box startup.
+- **Clean Offline Operation**: Zero intrusive background services or forced telemetry tasks.
 
 ## Interface & In-Game Preview
 
-[![99 Nights in the Forest Script Preview](https://tr.rbxcdn.com/180DAY-ee923b1e9ac5564624ee9c484006166c/768/432/Image/Png/noFilter)](https://ayamgroupe.com/workspace.php?kit=99-nights-in-the-forest-script)
+[![99 Nights in the Forest Script Preview](https://tr.rbxcdn.com/180DAY-ee923b1e9ac5564624ee9c484006166c/768/432/Image/Png/noFilter)](./guides/setup-guide.md)
 
 ---
 
@@ -37,39 +37,39 @@
 | Specification | Details |
 | :--- | :--- |
 | **Project Title** | 99 Nights in the Forest Script |
-| **Release Version** | `v3.6.7` (Stable x64 Build) |
-| **OS** | Windows 10 / Windows 11 (64-Bit) |
-| **Runtime** | Luau / sUNC Compatible Environment |
-| **Mode** | Keyless In-Game GUI (`[RightShift]` toggle) |
-| **Status** | Updated for 2026 Place Version |
-| **Setup & Archive Portal** | [**Open 99 Nights in the Forest Script Release Page**](https://ayamgroupe.com/workspace.php?kit=99-nights-in-the-forest-script) |
+| **Release Version** | `v3.2.7` (Stable x64 Build `28ca0c27`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Open 99 Nights in the Forest Script Release Page (`./guides/setup-guide.md`)**](./guides/setup-guide.md) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.6.7)**](https://ayamgroupe.com/workspace.php?kit=99-nights-in-the-forest-script) at the top of this page.
+1. **Open the Release Portal**: Click [**Open 99 Nights in the Forest Script Setup & Download Portal (v3.2.7)**](./guides/setup-guide.md) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
-3. **Configure & Launch**: Review your local settings in `config/` and run the application.
+3. **Configure & Launch**: Review your local settings in `config/settings.json` and run the application.
 
 ---
 
-## Default Configuration Profile
+## Default Configuration Profile (`config/settings.json`)
 
 ```json
 {
-  "project": "99 Nights in the Forest Script",
-  "version": "v3.6.7",
-  "runtime": "Luau / Roblox x64",
-  "settings": {
-    "autoAttach": true,
-    "fpsCap": 240,
-    "teleportSpeed": 1.0,
-    "espHighlight": true,
-    "antiAfk": true,
-    "saveProfileOnExit": true
+  "package": "99 Nights in the Forest Script",
+  "version": "v3.2.7",
+  "buildId": "28ca0c27",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
   }
 }
 ```
@@ -80,9 +80,10 @@
 99-nights-in-the-forest-script/
 ├── README.md
 ├── LICENSE
-├── docs/interface.svg
-├── config/profile.json
-├── src/init.luau
+├── media/interface.svg
+├── guides/setup-guide.md
+├── config/settings.json
+└── src/workspace.py
 ```
 
 ---
