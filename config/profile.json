@@ -1,0 +1,13 @@
+{
+  "project": "99 Nights in the Forest Script",
+  "version": "v3.6.7",
+  "runtime": "Luau / Roblox x64",
+  "settings": {
+    "autoAttach": true,
+    "fpsCap": 240,
+    "teleportSpeed": 1.0,
+    "espHighlight": true,
+    "antiAfk": true,
+    "saveProfileOnExit": true
+  }
+}
